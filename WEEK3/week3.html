@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b1022">
+  <title>Campus Notices | San Fabian National High School</title>
+  <link rel="icon" type="image/png" href="sfnhslogo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sfnhs.css">
+</head>
+<body>
+  <a class="skip-link" href="#notices">Skip to notices</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img class="brand-logo" src="sfnhslogo.jpg" alt="San Fabian National High School logo">
+        <div>
+          <p class="eyebrow">San Fabian National High School</p>
+          <h1>Campus Notices</h1>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#deadlines">Deadlines</a></li>
+          <li><a class="nav-cta" href="#post">Post a notice</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="intro">
+    <p>Announcements, schedules and deadlines for SFNHS students, teachers and parents.</p>
+  </div>
+
+  <div class="page">
+    <main id="notices">
+      <h2 class="section-title">Latest notices</h2>
+
+      <div class="notice-grid">
+        <article class="notice-card" data-category="academic">
+          <div class="notice-top">
+            <time class="date-badge" datetime="2026-10-12">
+              <span class="day">12</span>
+              <span class="mon">Oct</span>
+              <span class="year">2026</span>
+            </time>
+            <span class="tag">Academic</span>
+          </div>
+          <h3>Library hours extended</h3>
+          <p>The library stays open until 9 PM during midterm week.</p>
+        </article>
+
+        <article class="notice-card" data-category="event">
+          <div class="notice-top">
+            <time class="date-badge" datetime="2026-10-15">
+              <span class="day">15</span>
+              <span class="mon">Oct</span>
+              <span class="year">2026</span>
+            </time>
+            <span class="tag">Event</span>
+          </div>
+          <h3>Foundation Day program</h3>
+          <p>The program starts at 8 AM at the school gym. Wear your school shirt.</p>
+        </article>
+
+        <article class="notice-card" data-category="general">
+          <div class="notice-top">
+            <time class="date-badge" datetime="2026-10-18">
+              <span class="day">18</span>
+              <span class="mon">Oct</span>
+              <span class="year">2026</span>
+            </time>
+            <span class="tag">General</span>
+          </div>
+          <h3>Enrollment reminder</h3>
+          <p>The last day to add or drop subjects is Friday. Submit your forms to the registrar.</p>
+        </article>
+
+        <article class="notice-card" data-category="event">
+          <div class="notice-top">
+            <time class="date-badge" datetime="2026-10-20">
+              <span class="day">20</span>
+              <span class="mon">Oct</span>
+              <span class="year">2026</span>
+            </time>
+            <span class="tag">Event</span>
+          </div>
+          <h3>Programming contest</h3>
+          <p>Sign up at the ICT room by Monday. Teams of three are allowed.</p>
+        </article>
+
+        <article class="notice-card" data-category="general">
+          <div class="notice-top">
+            <time class="date-badge" datetime="2026-10-24">
+              <span class="day">24</span>
+              <span class="mon">Oct</span>
+              <span class="year">2026</span>
+            </time>
+            <span class="tag">General</span>
+          </div>
+          <h3>Wi-Fi maintenance</h3>
+          <p>The campus network will be down on Sunday morning for maintenance.</p>
+        </article>
+
+        <article class="notice-card" data-category="academic">
+          <div class="notice-top">
+            <time class="date-badge" datetime="2026-10-27">
+              <span class="day">27</span>
+              <span class="mon">Oct</span>
+              <span class="year">2026</span>
+            </time>
+            <span class="tag">Academic</span>
+          </div>
+          <h3>Scholarship applications open</h3>
+          <p>Students with a general average of 90 or better can apply at the Guidance Office.</p>
+        </article>
+      </div>
+    </main>
+
+    <aside class="sidebar" id="deadlines" aria-labelledby="deadlines-title">
+      <div class="panel">
+        <h2 class="section-title" id="deadlines-title">Upcoming deadlines</h2>
+
+        <h3>Categories</h3>
+        <ul class="categories">
+          <li>Academic</li>
+          <li>Event</li>
+          <li>General</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <table>
+          <caption>Deadlines this month</caption>
+          <thead>
+            <tr>
+              <th scope="col">Activity</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Enrolment ends</td>
+              <td>20 January</td>
+            </tr>
+            <tr>
+              <td>Programming contest registration</td>
+              <td>25 January</td>
+            </tr>
+            <tr>
+              <td>Midterm clearance submission</td>
+              <td>30 January</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </aside>
+
+    <section class="post-section" id="post">
+      <h2 class="section-title">Post a notice</h2>
+
+      <form class="notice-form" action="#" method="post">
+        <div class="field">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" required>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option value="academic">Academic</option>
+              <option value="event">Event</option>
+              <option value="general">General</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="field">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <button type="submit">Post notice</button>
+      </form>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="sfnhslogo.jpg" alt="">
+      <p>San Fabian National High School, San Fabian, Pangasinan</p>
+    </div>
+  </footer>
+</body>
+</html>

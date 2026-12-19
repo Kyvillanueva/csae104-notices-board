@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b1022">
+  <title>Posts | SFNHS Campus Notices</title>
+  <link rel="icon" type="image/jpeg" href="sfnhslogo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sfnhs.css">
+</head>
+<body>
+  <a class="skip-link" href="#posts">Skip to posts</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img class="brand-logo" src="sfnhslogo.jpg" alt="San Fabian National High School logo">
+        <div>
+          <p class="eyebrow">San Fabian National High School</p>
+          <h1>Campus Posts</h1>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="week5.html">Notices</a></li>
+          <li><a href="posts.html" aria-current="page">Posts</a></li>
+          <li><a href="login.html">Log in</a></li>
+          <li><a class="nav-cta" href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="intro">
+    <p>Sample posts loaded from a public test service with fetch.</p>
+  </div>
+
+  <main class="page posts-page" id="posts">
+    <section>
+      <h2 class="section-title">Latest posts</h2>
+
+      <div class="board-state is-loading" id="board-state" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <p id="board-state-text">Loading posts...</p>
+        <button type="button" id="retry" hidden>Try again</button>
+      </div>
+
+      <div class="notice-grid" id="posts-grid" aria-busy="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="sfnhslogo.jpg" alt="">
+      <p>San Fabian National High School, San Fabian, Pangasinan</p>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+</body>
+</html>

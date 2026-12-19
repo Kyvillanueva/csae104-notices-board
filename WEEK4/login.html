@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b1022">
+  <title>Log in | SFNHS Campus Notices</title>
+  <link rel="icon" type="image/jpeg" href="sfnhslogo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sfnhs.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <img src="sfnhslogo.jpg" alt="San Fabian National High School logo">
+        <div>
+          <p>San Fabian National High School</p>
+          <h1>Log in</h1>
+        </div>
+      </div>
+
+      <form data-auth="login" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" autocomplete="current-password" required>
+        </div>
+
+        <label class="check"><input type="checkbox" id="show-password"> Show password</label>
+
+        <p class="form-status" id="auth-status" role="status" aria-live="polite"></p>
+
+        <button type="submit">Log in</button>
+      </form>
+
+      <p class="auth-switch">No account yet? <a href="register.html">Register</a></p>
+      <p class="back-link"><a href="splash.html">Back to the start page</a></p>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

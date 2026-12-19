@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Notices</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logos">
+      <img src="dmmmsulogo.png" alt="DMMMSU logo">
+    </div>
+    <h1>Campus Notices</h1>
+    <nav>
+      <ul>
+        <li><a href="#notices">Notices</a></li>
+        <li><a href="#deadlines">Deadlines</a></li>
+        <li><a href="#post">Post a notice</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="notices">
+      <h2>Latest notices</h2>
+
+      <article>
+        <h3>Library hours extended</h3>
+        <p class="meta"><time datetime="2026-10-12">12 October 2026</time> &middot; <span class="tag">Academic</span></p>
+        <p>The library stays open until 9 PM during midterm week.</p>
+      </article>
+
+      <article>
+        <h3>Foundation Day program</h3>
+        <p class="meta"><time datetime="2026-10-15">15 October 2026</time> &middot; <span class="tag">Event</span></p>
+        <p>The program starts at 8 AM at the university gym. Wear your college shirt.</p>
+      </article>
+
+      <article>
+        <h3>Enrollment reminder</h3>
+        <p class="meta"><time datetime="2026-10-18">18 October 2026</time> &middot; <span class="tag">General</span></p>
+        <p>The last day to add or drop subjects is Friday. Submit your forms to the registrar.</p>
+      </article>
+    </section>
+
+    <section id="deadlines">
+      <h2>Upcoming deadlines</h2>
+
+      <h3>Categories</h3>
+      <ul>
+        <li>Academic</li>
+        <li>Event</li>
+        <li>General</li>
+      </ul>
+
+      <table>
+        <caption>Deadlines this month</caption>
+        <thead>
+          <tr>
+            <th scope="col">Activity</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Enrolment ends</td>
+            <td>20 January</td>
+          </tr>
+          <tr>
+            <td>Programming contest registration</td>
+            <td>25 January</td>
+          </tr>
+          <tr>
+            <td>Midterm clearance submission</td>
+            <td>30 January</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="post">
+      <h2>Post a notice</h2>
+
+      <form action="#" method="post">
+        <p>
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" required>
+        </p>
+
+        <p>
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="academic">Academic</option>
+            <option value="event">Event</option>
+            <option value="general">General</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </p>
+
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </p>
+
+        <p>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <button type="submit">Post notice</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>College of Computer Science, DMMMSU-SLUC</p>
+  </footer>
+</body>
+</html>

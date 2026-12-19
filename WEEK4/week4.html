@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b1022">
+  <title>Campus Notices | San Fabian National High School</title>
+  <link rel="icon" type="image/png" href="sfnhslogo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sfnhs.css">
+</head>
+<body>
+  <a class="skip-link" href="#notices">Skip to notices</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img class="brand-logo" src="sfnhslogo.jpg" alt="San Fabian National High School logo">
+        <div>
+          <p class="eyebrow">San Fabian National High School</p>
+          <h1>Campus Notices</h1>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#deadlines">Deadlines</a></li>
+          <li><a href="login.html">Log in</a></li>
+          <li><a class="nav-cta" href="#post">Post a notice</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="intro">
+    <p>Announcements, schedules and deadlines for SFNHS students, teachers and parents.</p>
+  </div>
+
+  <div class="page">
+    <main id="notices">
+      <h2 class="section-title">Latest notices</h2>
+
+      <div class="toolbar">
+        <div class="field">
+          <label for="search">Search notices</label>
+          <input type="search" id="search" placeholder="Try &quot;library&quot; or &quot;Wi-Fi&quot;" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="filter">Category</label>
+          <select id="filter">
+            <option value="all">All categories</option>
+            <option value="academic">Academic</option>
+            <option value="event">Event</option>
+            <option value="general">General</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+
+      <div class="notice-grid" id="notice-grid">
+        <noscript><p class="empty">Turn on JavaScript to see the notices.</p></noscript>
+      </div>
+    </main>
+
+    <aside class="sidebar" id="deadlines" aria-labelledby="deadlines-title">
+      <div class="panel">
+        <h2 class="section-title" id="deadlines-title">Upcoming deadlines</h2>
+
+        <h3>Categories</h3>
+        <ul class="categories">
+          <li><button type="button" data-filter="academic" aria-pressed="false">Academic</button></li>
+          <li><button type="button" data-filter="event" aria-pressed="false">Event</button></li>
+          <li><button type="button" data-filter="general" aria-pressed="false">General</button></li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <table>
+          <caption>Deadlines this month</caption>
+          <thead>
+            <tr>
+              <th scope="col">Activity</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Enrolment ends</td>
+              <td>20 January</td>
+            </tr>
+            <tr>
+              <td>Programming contest registration</td>
+              <td>25 January</td>
+            </tr>
+            <tr>
+              <td>Midterm clearance submission</td>
+              <td>30 January</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </aside>
+
+    <section class="post-section" id="post">
+      <h2 class="section-title">Post a notice</h2>
+
+      <form class="notice-form" id="post-form" action="#" method="post">
+        <div class="field">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" required>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option value="academic">Academic</option>
+              <option value="event">Event</option>
+              <option value="general">General</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="field">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <p class="form-status" id="post-status" role="status" aria-live="polite"></p>
+
+        <button type="submit">Post notice</button>
+      </form>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="sfnhslogo.png" alt="">
+      <p>San Fabian National High School, San Fabian, Pangasinan</p>
+    </div>
+  </footer>
+
+  <script src="week4.js"></script>
+</body>
+</html>
